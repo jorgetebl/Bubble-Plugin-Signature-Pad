@@ -1,0 +1,147 @@
+{
+    "add_hover_pressed": false,
+    "add_is_visible": true,
+    "can_fit_height": true,
+    "can_fit_width": true,
+    "category": "visual elements",
+    "default_dim": {
+        "height": 200,
+        "width": 400
+    },
+    "display": "Signature Pad",
+    "events": {
+        "AAL": {
+            "caption": "On signature change",
+            "doc": "Triggered when the signature changes",
+            "name": "on_signature_change"
+        },
+        "AAM": {
+            "caption": "On signature cleared",
+            "doc": "Triggered when the signature is cleared",
+            "name": "on_signature_cleared"
+        },
+        "AAN": {
+            "caption": "On begin",
+            "doc": "Triggered when user starts signing",
+            "name": "on_begin"
+        },
+        "AAO": {
+            "caption": "On end",
+            "doc": "Triggered when user finishes a stroke",
+            "name": "on_end"
+        }
+    },
+    "fields": {
+        "AAD": {
+            "caption": "Pen Color",
+            "default_val": "rgba(0,0,0,1)",
+            "doc": "Color of the signature pen",
+            "editor": "Color",
+            "in_style": true,
+            "name": "pen_color",
+            "optional": true,
+            "rank": 0
+        },
+        "AAE": {
+            "caption": "Pen Width",
+            "default_val": 2,
+            "doc": "Width of the signature line",
+            "editor": "DynamicValue",
+            "name": "pen_width",
+            "optional": true,
+            "rank": 1,
+            "value": "number"
+        },
+        "AAF": {
+            "caption": "Background Color",
+            "default_val": "rgba(255,255,255,1)",
+            "doc": "Background color of the signature pad",
+            "editor": "Color",
+            "in_style": true,
+            "name": "background_color",
+            "optional": true,
+            "rank": 2
+        },
+        "AAG": {
+            "caption": "Show Clear Button",
+            "default_val": true,
+            "doc": "Show a button to clear the signature",
+            "editor": "DynamicValue",
+            "name": "show_clear_button",
+            "optional": true,
+            "rank": 3,
+            "value": "boolean"
+        },
+        "AAH": {
+            "caption": "Placeholder Text",
+            "default_val": "Sign here",
+            "doc": "Text shown when signature is empty",
+            "editor": "DynamicValue",
+            "name": "placeholder_text",
+            "optional": true,
+            "rank": 4,
+            "value": "text"
+        },
+        "AAI": {
+            "caption": "Border Color",
+            "default_val": "rgba(200,200,200,1)",
+            "doc": "Color of the signature pad border",
+            "editor": "Color",
+            "in_style": true,
+            "name": "border_color",
+            "optional": true,
+            "rank": 5
+        },
+        "AAJ": {
+            "caption": "Export Format",
+            "default_val": "png",
+            "doc": "Format for exporting the signature",
+            "editor": "Dropdown",
+            "name": "export_format",
+            "optional": true,
+            "options": "png, jpeg, svg",
+            "rank": 6
+        }
+    },
+    "icon": "ion-edit",
+    "platform_type": "web",
+    "property_applications": {
+        "Background": true,
+        "Border": true,
+        "BoxShadow": true,
+        "MinWidth": true,
+        "Padding": true,
+        "resizable": true
+    },
+    "states": {
+        "AAK": {
+            "caption": "Signature Data URL",
+            "doc": "Base64 data URL of the signature image",
+            "initialization_code": {
+                "fn": "function(properties, context) {\nreturn '';\n}"
+            },
+            "name": "signature_data_url",
+            "value": "text"
+        },
+        "AAL": {
+            "caption": "Is Empty",
+            "doc": "Whether the signature pad is empty",
+            "initialization_code": {
+                "fn": "function(properties, context) {\nreturn true;\n}"
+            },
+            "name": "is_empty",
+            "value": "boolean"
+        },
+        "AAM": {
+            "caption": "Has Signature",
+            "doc": "Whether there is a signature",
+            "initialization_code": {
+                "fn": "function(properties, context) {\nreturn false;\n}"
+            },
+            "name": "has_signature",
+            "value": "boolean"
+        }
+    }
+}
+
+

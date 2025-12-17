@@ -1,0 +1,12 @@
+{
+    "categories": {
+        "0": "forms",
+        "1": "utilities"
+    },
+    "description": "## Signature Pad Pro\n\nCapture digital signatures in your Bubble app with this professional signature pad.\n\n## Features\n- Smooth signature capture\n- Customizable pen color and width\n- Export as PNG, JPEG, or SVG\n- Clear signature button\n- Undo last stroke\n- Touch and mouse support\n- Responsive design\n- Save signature to database\n\n## Use Cases\n- Contracts and agreements\n- Delivery confirmations\n- Consent forms\n- Work orders\n- Legal documents",
+    "license": "commercial",
+    "name": "Signature Pad Pro",
+    "plugin_instructions": "## Quick Start\n1. Add the Signature Pad to your page\n2. Users can sign with mouse or touch\n3. Use 'Get Signature' action to retrieve the image\n4. Save to your database or download"
+}
+
+
